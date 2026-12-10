@@ -1,0 +1,25 @@
+{
+  "name": "ja-learner-parsing-benchmark",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A benchmark for Japanese parsers, from a language learner's point of view: units, readings, dictionary forms and set phrases.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "validate": "tsx src/validate.ts data/public.jsonl",
+    "score": "tsx src/score.ts"
+  },
+  "dependencies": {
+    "openai": "4.104.0",
+    "sudachi-wasm333": "1.0.3",
+    "zod": "3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "24.2.1",
+    "tsx": "4.20.6",
+    "typescript": "5.9.3",
+    "vitest": "3.2.7"
+  }
+}
