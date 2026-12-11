@@ -1,14 +1,14 @@
 {
-  "name": "ja-learner-parsing-benchmark",
+  "name": "l2parse-bench",
   "version": "0.1.0",
   "private": true,
-  "description": "A benchmark for Japanese parsers, from a language learner's point of view: units, readings, dictionary forms and set phrases.",
+  "description": "L2Parse Bench: a multi-language benchmark for parsers, from a second-language learner's point of view.",
   "license": "MIT",
   "type": "module",
   "scripts": {
     "test": "vitest run",
     "typecheck": "tsc --noEmit",
-    "validate": "tsx src/validate.ts data/public.jsonl",
+    "validate": "tsx src/validate.ts languages/ja/public.jsonl",
     "score": "tsx src/score.ts"
   },
   "dependencies": {
